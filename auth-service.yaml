@@ -1,0 +1,53 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Auth Service
+meta:
+  id: wrk_0eceddcd814c40c9b345f952faa762ce
+  created: 1764157416136
+  modified: 1764157500306
+  description: ""
+collection:
+  - url: api/auth-service
+    name: login
+    meta:
+      id: req_f0fb4f6f8710451db86594f0d7d6b610
+      created: 1764157416151
+      modified: 1764157458921
+      isPrivate: false
+      description: ""
+      sortKey: -1764157416151
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"username": "asdfb"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_91ca5b66e60c233bb02d63b9994b17e7103cc0ff
+    created: 1764157416145
+    modified: 1764157416145
+environments:
+  name: Base Environment
+  meta:
+    id: env_91ca5b66e60c233bb02d63b9994b17e7103cc0ff
+    created: 1764157416143
+    modified: 1764157416143
+    isPrivate: false
